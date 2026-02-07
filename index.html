@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Card</title>
+  <link rel="stylesheet" href="coverpg.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="balloons">
+  <div class="balloon-wrap b1">
+    <div class="balloon"></div>
+  </div>
+
+  <div class="balloon-wrap b2">
+    <div class="balloon"></div>
+  </div>
+
+  <div class="balloon-wrap b3">
+    <div class="balloon"></div>
+  </div>
+
+  <div class="balloon-wrap b4">
+    <div class="balloon"></div>
+  </div>
+</div>
+
+
+  <div id="book">
+
+    <!-- COVER PAGE -->
+    <div id="page1" class="page right-page active cover">
+      <h1>Happy Birthday Mum ❤️</h1>
+      <button class="continue" data-next="page2">Open card →</button>
+    </div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page left-page">
+
+<div class="letter-box" id="letter-box">
+  <div id="text"></div>
+  <div id="cursor">|</div>
+</div>
+
+  <button class="prev" data-prev="page1">← Previous</button>
+  <button class="continue" data-next="page3">Next page →</button>
+
+</div>
+
+  <!-- PAGE 3 -->
+  <div id="page3" class="page left-page">
+    <button class="prev" data-prev="page2">← Previous</button>
+       <div class="letter">
+        <p>
+          Best Mum I could ever ask for.<br><br>
+        
+        </p>
+  <div class="polaroid-stack">
+
+  </div>
+    <div class="polaroid p1">
+    <img src="photos/photos/photo1.jpeg">
+  </div>
+
+  <div class="polaroid p2">
+    <img src="photos/photos/photo2.jpeg">
+  </div>
+
+  <div class="polaroid p3">
+    <img src="photos/photos/photo3.jpeg">
+  </div>
+
+  <div class="polaroid p4">
+    <img src="photos/photos/photo4.jpeg">
+  </div>
+
+  <div class="polaroid p5">
+    <img src="photos/photos/photo5.jpeg">
+  </div>
+
+  <div class="polaroid p6">
+    <img src="photos/photos/photo6.jpeg">
+  </div>
+</div>
+
+
+</div>
+
+
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
